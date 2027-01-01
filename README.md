@@ -1,49 +1,60 @@
-<h1 align="center">Salut, moi c'est DeSneak 👋</h1>
+<div align="center">
 
-<p align="center">
-  <em>🎓 Étudiant en cybersécurité | 💻 En apprentissage constant</em>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:1a1b27,100:7aa2f7&text=DeSneak&fontColor=ffffff&fontSize=52&fontAlignY=38" alt="DeSneak" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2ECC71&center=true&vCenter=true&width=500&lines=%C3%89tudiant+en+cybersecurit%C3%A9+%F0%9F%94%92;Passionn%C3%A9+de+syst%C3%A8mes+et+de+r%C3%A9seaux;Toujours+en+train+d'apprendre+%F0%9F%93%9A" alt="" />
-</p>
+### Développeur FiveM et web
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-DeSneak-7aa2f7?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27)](https://github.com/DeSneak)
 
-### 🧑‍💻 À propos de moi
+</div>
 
-- 🔐 Actuellement étudiant en **cybersécurité**
-- 💻 Je code en **Python**, **JavaScript**, **HTML** et **CSS**
-- 📖 En apprentissage continu des concepts de sécurité offensive et défensive
-- 🚀 Objectif : construire des projets concrets et progresser en sécurité informatique
-- ⚡ Fun fact : chaque bug est une leçon de sécurité déguisée
+## À propos
 
----
+Je développe des scripts FiveM, des interfaces web et des outils d'automatisation. J'aime résoudre des problèmes concrets, optimiser ce qui existe déjà et explorer de nouvelles technologies.
 
-### 🛠️ Stack technique
+## Technologies
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=js,python,lua,html,css" alt="JavaScript, Python, Lua, HTML, CSS" />
 
-### 📊 Statistiques GitHub
+</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DeSneak&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="" height="165"/>
-  <img src="https://streak-stats.demolab.com/?user=DeSneak&theme=radical&hide_border=true" alt="" height="165"/>
-</p>
+<br>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeSneak&layout=compact&theme=radical&hide_border=true" alt="" />
-</p>
+| Domaine | Outils |
+| :--- | :--- |
+| **Scripts FiveM** | Lua, HTML, CSS |
+| **Développement web** | HTML, CSS, JavaScript |
+| **Programmation et automatisation** | Python |
 
----
+## Projets
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DeSneak&label=Visiteurs%20du%20profil&color=2ECC71&style=flat" alt="" />
-</p>
+| Projet | Description | Technologies |
+| :--- | :--- | :--- |
+| **Infra X Dev** | Serveur dédié à la vente de scripts FiveM | Lua, HTML, CSS |
+| **XRepair** | Script FiveM de mécano autonome | Lua, HTML, CSS |
+
+[Voir tous mes repositories →](https://github.com/DeSneak?tab=repositories)
+
+## Statistiques
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=DeSneak&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="Statistiques GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeSneak&layout=compact&theme=tokyonight&hide_border=true&locale=fr" alt="Langages les plus utilisés" />
+
+</div>
+
+## Contact
+
+Une idée, une collaboration ou simplement envie de parler développement ? Retrouve-moi sur [GitHub](https://github.com/DeSneak).
+
+<div align="center">
+<br>
+
+**Code. Create. Innovate. Repeat.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:1a1b27,100:7aa2f7" alt="" />
+
+</div>
