@@ -10,7 +10,7 @@
 
 ## À propos
 
-Je développe des scripts FiveM, des interfaces web et des outils d'automatisation. J'aime résoudre des problèmes concrets, optimiser ce qui existe déjà et explorer de nouvelles technologies.
+Je développe des scripts FiveM, des interfaces web et des outils d'automatisation. J'aime résoudre des problèmes concrets.
 
 ## Technologies
 
