@@ -41,8 +41,8 @@ Je développe des scripts FiveM, des interfaces web et des outils d'automatisati
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DeSneak&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="Statistiques GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeSneak&layout=compact&theme=tokyonight&hide_border=true&locale=fr" alt="Langages les plus utilisés" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DeSneak&theme=tokyonight" alt="Statistiques GitHub" />
+<img height="170" src="https://streak-stats.demolab.com/?user=DeSneak&theme=tokyonight&hide_border=true&locale=fr&card_width=560" alt="Contributions GitHub" />
 
 </div>
 
