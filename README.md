@@ -48,12 +48,11 @@ Je développe des scripts FiveM, des interfaces web et des outils d'automatisati
 
 ## Contact
 
-Une idée, une collaboration ou simplement envie de parler développement ? Retrouve-moi sur [GitHub](https://github.com/DeSneak).
+Une idée, une collaboration? Retrouve-moi sur [GitHub](https://github.com/DeSneak).
 
 <div align="center">
 <br>
 
-**Code. Create. Innovate. Repeat.**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0:1a1b27,100:7aa2f7" alt="" />
 
